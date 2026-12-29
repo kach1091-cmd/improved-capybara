@@ -1,1 +1,18 @@
-{"name":"cataleya360","version":"1.0.0","private":true,"description":"Cataleya360 independent PWA and Android shell","scripts":{"cap:sync":"cap sync android","android:open":"cap open android"},"dependencies":{"@capacitor/android":"^7.4.3","@capacitor/core":"^7.4.3"},"devDependencies":{"@capacitor/cli":"^7.4.3"}}
+{
+  "name": "cataleya360",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cataleya360 independent PWA and Android shell",
+  "scripts": {
+    "cap:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "typescript": "^5.9.3"
+  }
+}
