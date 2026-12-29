@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="Cataleya360, plataforma local de organización jurídica y documental.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Cataleya360 | Soberanía Jurídica</title>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">C</div><div><strong>CATALEYA<span>360</span></strong><small>SOBERANÍA JURÍDICA</small></div></div>
+  <nav id="nav">
+    <button class="nav-item active" data-view="dashboard">◫ <span>Panel general</span></button>
+    <button class="nav-item" data-view="cases">▤ <span>Expedientes</span></button>
+    <button class="nav-item" data-view="tasks">☷ <span>Agenda y tareas</span></button>
+    <button class="nav-item" data-view="evidence">⌕ <span>Registro documental</span></button>
+    <button class="nav-item" data-view="settings">⚙ <span>Datos y respaldo</span></button>
+  </nav>
+  <div class="side-foot"><span class="live-dot"></span> Modo local · Sin nube</div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="eyebrow">ESPACIO DE TRABAJO</span><h1 id="page-title">Panel general</h1></div><div class="top-actions"><span class="local-pill">● LOCAL</span><button class="primary" id="quick-add">＋ Nuevo registro</button></div></header>
+<section id="view" aria-live="polite"></section>
+<footer>CATALeya360 · Beta independiente · Los datos permanecen en este dispositivo.</footer>
+</main>
+</div>
+<dialog id="modal"><form method="dialog" id="record-form"><div class="modal-head"><h2 id="modal-title">Nuevo registro</h2><button class="icon-btn" value="cancel" aria-label="Cerrar">×</button></div><div id="modal-fields"></div><div class="modal-actions"><button class="secondary" value="cancel">Cancelar</button><button class="primary" id="save-record" value="default">Guardar</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
